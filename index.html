@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dynamic Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="quiz-container">
+    <div class="quiz-title">Dynamic Quiz Application</div>
+    <div class="quiz-subtitle">
+        Test your knowledge with timed, intelligent questions
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+        <select id="category">
+            <option value="">Select Subject</option>
+            <option value="technical">Technical</option>
+            <option value="aptitude">Aptitude</option>
+            <option value="english">English</option>
+            <option value="general">General Knowledge</option>
+            <option value="logical">Logical Reasoning</option>
+            <option value="current">Current Affairs</option>
+            <option value="fun">Fun Trivia</option>
+        </select>
+
+
+        <select id="difficulty">
+            <option value="">Select Difficulty</option>
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+        </select>
+
+        <button id="startBtn">Start Quiz</button>
+    </div>
+
+    <!-- Question Section -->
+    <div class="question-box" id="questionBox">
+        <div class="timer" id="timer">Time Left: 20s</div>
+        <div class="question-text" id="questionText"></div>
+        <div class="options" id="options"></div>
+        <button id="nextBtn">Next</button>
+    </div>
+
+    <!-- Result Section -->
+    <!-- Result Section -->
+<div class="result-box" id="resultBox">
+    <h2>Quiz Completed!</h2>
+
+    <p id="summaryText"></p>
+
+    <div style="margin:20px 0;">
+        <canvas id="resultPie" height="200"></canvas>
+    </div>
+
+    <div style="margin:20px 0;">
+        <canvas id="resultBar" height="200"></canvas>
+    </div>
+    <button id="restartBtn" class="restart-btn">Restart Quiz</button>
+
+</div>
+
+</div>
+
+<div id="fullscreenWarning" class="fs-warning">
+    <div class="fs-box">
+        <h3>⚠️ Fullscreen Required</h3>
+        <p> Do not leave fullscreen or switch tabs during the quiz.</p>
+        <button id="resumeFullscreen">Return to Fullscreen</button>
+    </div>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
